@@ -1,0 +1,2 @@
+# Store text files with LF line endings; Git converts them for each checkout.
+* text=auto
