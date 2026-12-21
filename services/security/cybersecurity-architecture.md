@@ -1,27 +1,42 @@
 ---
 layout: offering
 title: Cybersecurity Architecture Consultation
-description: Threat modeling and security architecture for systems that need clear, defensible controls.
+description: Operational security architecture for vulnerability management, open-source risk, and agentic systems.
 section: security
-kicker: Security consultation
+kicker: Security consultation · Architecture
 category_label: Security
 category_url: /services/security/
 contact: security@jycsec.com
 permalink: /services/security/cybersecurity-architecture/
 ---
 
-## Good fit
+## When this is useful
 
-This engagement is for a new design, a material system change, or an architecture that has grown faster than its security model. The goal is not a generic checklist. It is a reasoned view of what must be trusted, what can fail, and where controls create the most leverage.
+This engagement is for teams whose security program has outgrown its original assumptions. You may have a vulnerability backlog without a defensible way to prioritize it, critical products built on open-source dependencies, or agents beginning to act on company data and systems.
 
-## Possible focus areas
+The goal is not a shelf-bound diagram or a generic control checklist. It is an architecture and operating model that help people make better security decisions after the engagement ends.
 
-- Assets, actors, trust boundaries, and abuse cases
-- Identity, authorization, secrets, and service-to-service trust
-- Cloud, network, application, and data control design
-- Logging, detection, incident readiness, and recovery assumptions
-- Security requirements that engineering teams can verify
+## Three areas of focus
 
-## Typical output
+### Vulnerability management that drives decisions
 
-Scope determines the deliverable: an architecture review, a threat model, prioritized findings, decision records, or working sessions with the implementing team. Recommendations distinguish immediate risk reduction from longer-term structural work.
+Replace an undifferentiated CVE queue with a system that accounts for reachability, exploitability, business impact, compensating controls, and ownership. We can examine asset visibility, intake and triage, remediation expectations, exceptions, verification, and the feedback loop into engineering.
+
+### Open-source security as architecture
+
+Open source is not merely a scanner finding. It affects how software enters the organization, how provenance is established, who can approve exceptions, and what happens when a dependency becomes unmaintained or compromised. Work may cover dependency policy, SBOM use, build provenance, update strategy, and patch, fork, replace, or isolate decisions.
+
+### Agentic security
+
+Agents introduce identities, permissions, memory, tool access, and delegated authority that conventional application models often hide. We can design trust boundaries for model context, retrieval, MCP or other tool protocols, human approvals, audit trails, revocation, and recovery when an agent behaves outside its intended role.
+
+## How I work
+
+1. Define the business objective, constraints, and decisions the architecture must support.
+2. Trace assets, identities, data flows, dependencies, and trust boundaries.
+3. Model plausible attack paths and operational failure modes.
+4. Design controls with owners, verification criteria, and an implementation sequence.
+
+## What you leave with
+
+Scope may produce a current-state map, threat model, decision-ready architecture memo, vulnerability-management operating model, open-source guardrails, or agent security reference architecture. Recommendations separate immediate risk reduction from structural work and include a practical way to verify that the intended control exists.
