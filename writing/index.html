@@ -1,0 +1,30 @@
+---
+layout: default
+title: Writing
+description: Notes and research from jycsec across security, AI, finance, medicine, games, psychiatry, and psychology.
+section: writing
+permalink: /writing/
+---
+<div class="wrap page-space">
+  <header class="page-header">
+    <p class="eyebrow">Writing</p>
+    <h1>Notes across changing fields.</h1>
+    <p class="lede">Security, AI, finance, medical research, games, psychiatry, psychology, and whatever becomes useful next.</p>
+  </header>
+
+  {% if site.posts.size > 0 %}
+    <div class="post-list">
+      {% for post in site.posts %}
+        <article class="post-row">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+          <div>
+            <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+            {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <p class="empty">The archive is empty. The first note will appear here.</p>
+  {% endif %}
+</div>

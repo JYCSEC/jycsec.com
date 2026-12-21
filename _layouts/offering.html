@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<div class="wrap narrow page-space">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="{{ '/services/' | relative_url }}">Services</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ page.category_url | relative_url }}">{{ page.category_label }}</a>
+  </nav>
+
+  <article class="offering">
+    <header class="offering-header">
+      <p class="eyebrow">{{ page.kicker }}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="lede">{{ page.description }}</p>
+      <a class="button" href="mailto:{{ page.contact }}?subject={{ page.title | url_encode }}">Start a conversation</a>
+    </header>
+
+    <div class="prose">
+      {{ content }}
+    </div>
+
+    <footer class="contact-panel">
+      <p class="eyebrow">Outreach</p>
+      <h2>Discuss scope and fit.</h2>
+      <p>Email <a href="mailto:{{ page.contact }}?subject={{ page.title | url_encode }}">{{ page.contact }}</a>. Include the outcome you want, relevant context, and any timing constraints.</p>
+    </footer>
+  </article>
+</div>

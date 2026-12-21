@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<div class="wrap narrow page-space">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="{{ '/writing/' | relative_url }}">Writing</a>
+    <span aria-hidden="true">/</span>
+    <span>Note</span>
+  </nav>
+
+  <article class="prose">
+    <header class="article-header">
+      <p class="meta">
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+        {% for topic in page.topics %}
+          <span>{{ topic }}</span>
+        {% endfor %}
+      </p>
+      <h1>{{ page.title }}</h1>
+      {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+    </header>
+    {{ content }}
+  </article>
+
+  <p class="back-link"><a href="{{ '/writing/' | relative_url }}">← All writing</a></p>
+</div>

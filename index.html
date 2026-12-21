@@ -1,57 +1,57 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="JYCSEC on GitHub Pages">
-  <title>JYCSEC</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: #09090b;
-      color: #fafafa;
-    }
+---
+layout: default
+description: Independent writing and advisory work across security, systems, finance, research, and strategic games.
+section: home
+---
+<section class="hero wrap">
+  <p class="eyebrow">Independent practice and notes</p>
+  <h1>Security, systems, and strategy.</h1>
+  <p class="lede">Writing and practical work across cybersecurity, AI, finance, medical research, strategic games, psychiatry, and psychology.</p>
+  <div class="actions">
+    <a class="button" href="{{ '/services/' | relative_url }}">Consulting and Coaching Services</a>
+    <a class="button secondary" href="{{ '/writing/' | relative_url }}">Read the writing</a>
+  </div>
+</section>
 
-    * {
-      box-sizing: border-box;
-    }
+<section class="section">
+  <div class="wrap">
+    <div class="section-heading">
+      <h2>Current topics</h2>
+      <p>Subject areas can change. The through-line is careful reasoning about complex systems, incentives, risk, and decision-making.</p>
+    </div>
+    <ul class="topic-list" aria-label="Current writing topics">
+      <li>Security</li>
+      <li>Artificial intelligence</li>
+      <li>Finance</li>
+      <li>Medical research</li>
+      <li>Strategic games</li>
+      <li>Video games</li>
+      <li>Psychiatry</li>
+      <li>Psychology</li>
+    </ul>
+  </div>
+</section>
 
-    body {
-      min-height: 100vh;
-      margin: 0;
-      display: grid;
-      place-items: center;
-      padding: 2rem;
-      background:
-        radial-gradient(circle at top, rgba(34, 197, 94, 0.16), transparent 38rem),
-        #09090b;
-    }
-
-    main {
-      max-width: 42rem;
-      text-align: center;
-    }
-
-    p {
-      margin: 0;
-      color: #a1a1aa;
-      font-size: clamp(1rem, 3vw, 1.25rem);
-    }
-
-    h1 {
-      margin: 0.5rem 0 1rem;
-      font-size: clamp(3rem, 12vw, 7rem);
-      letter-spacing: -0.07em;
-      line-height: 0.95;
-    }
-  </style>
-</head>
-<body>
-  <main>
-    <p>Site setup complete</p>
-    <h1>jycsec.com</h1>
-    <p>Hosted with GitHub Pages.</p>
-  </main>
-</body>
-</html>
+<section class="section">
+  <div class="wrap">
+    <div class="section-heading">
+      <h2>Latest writing</h2>
+      <p>Short notes, deeper research, and working models. Posts are static, readable, and free of tracking scripts.</p>
+    </div>
+    {% if site.posts.size > 0 %}
+      <div class="post-list">
+        {% for post in site.posts limit: 6 %}
+          <article class="post-row">
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+            <div>
+              <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+              {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p class="empty">No public notes yet. New entries will appear here.</p>
+    {% endif %}
+  </div>
+</section>

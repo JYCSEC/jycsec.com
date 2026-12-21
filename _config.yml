@@ -1,0 +1,16 @@
+title: jycsec
+description: Security, systems, and strategy.
+url: https://jycsec.com
+baseurl: ""
+permalink: /writing/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude:
+  - README.md
