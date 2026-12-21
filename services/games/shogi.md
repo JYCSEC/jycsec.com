@@ -1,27 +1,29 @@
 ---
 layout: offering
 title: Beginner Shogi Coaching
-description: Beginner Shogi coaching for piece fluency, drops, king safety, and tactical awareness.
-section: games
-kicker: Game coaching · Beginner
-category_label: Game coaching
-category_url: /services/games/
+headline: Put the pieces in your hand to work.
+description: Learn Shogi through a guided game. I'll help you read the board, protect your king, and find useful drops without memorizing a book of openings.
+kicker: Beginners · First games and guided review
+action: Request a Shogi lesson
+focus:
+  - Play my first game
+  - Learn drops and promotion
+  - Review a recent game
+example: I know chess, but I keep missing threats from pieces in hand.
+order: 3
 contact: shogi@jycsec.com
-permalink: /services/games/shogi/
 ---
 
-## Good fit
+## Coming from chess?
 
-New players who want structure while learning a game with unfamiliar pieces, promotion rules, and drops. Coaching emphasizes principles that make the board easier to read.
+You win a piece, trade a few more, and suddenly your opponent drops a silver next to your king. That's the part of Shogi I want you to be able to see coming.
 
-## Possible focus areas
+We'll play through short positions together before putting them into a game. If you're brand new, we'll start with piece direction, movement, and promotion.
 
-- Piece movement, promotion, notation, and legal drops
-- Material value when captured pieces can return
-- King castles and basic attacking formations
-- Common tactical patterns and mating shapes
-- A repeatable process for reviewing losses
+## Your first game plan
 
-## Format
+- Set up a simple castle and see which squares it protects.
+- Check both players' pieces in hand before deciding whether a trade helps.
+- Use a drop to block a threat or complete a mating pattern.
 
-Sessions combine short explanations, guided positions, and review of complete games. Early work stays narrow enough to convert understanding into play.
+You'll leave with a starting formation you can set up again and a small set of drop puzzles. No prior chess experience required.

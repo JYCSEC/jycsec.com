@@ -1,0 +1,71 @@
+{% assign puzzle = site.data.desperado %}
+<aside id="study" aria-label="One-move chess study"
+       data-start="{{ puzzle.queen.from }}" data-end="{{ puzzle.queen.to }}" data-duration="{{ puzzle.queen.duration_ms }}">
+  <div class="turn">
+    <strong>White to move</strong>
+    <button type="button" id="replay" hidden></button>
+  </div>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <path id="pawn" d="M10 35v-3q7-3 7-13a7 7 0 1 1 6 0q0 10 7 13v3z"/>
+      <path id="rook" d="M7 5h6v5h4V5h6v5h4V5h6v10l-5 4v10l5 3v3H7v-3l5-3V19l-5-4zM12 19h16M12 29h16"/>
+      <g id="bishop">
+        <path d="M8 35v-3q12-4 4-12Q6 15 20 5q14 10 8 15-8 8 4 12v3zM14 25h12"/>
+        <path class="detail" d="m24 10-6 8"/>
+      </g>
+      <g id="knight">
+        <path d="M8 35v-4q1-5 9-12l-8 4-5-5 9-10-1-5 7 3 5-3v5q11 4 9 27z"/>
+        <path class="detail" d="M14 13h2m8 0q6 5 5 16M11 31h19"/>
+      </g>
+      <g id="king">
+        <path d="M20 3v8m-4-5h8M10 30Q9 24 5 20q-5-12 11-6 4-9 8 0 16-6 11 6-4 4-5 10l2 5H8z"/>
+        <path class="detail" d="M16 15l4 9 4-9M11 29h18"/>
+      </g>
+      <g id="queen">
+        <path d="M8 35l2-6L4 12l9 8 1-12 6 10 6-10 1 12 9-8-6 17 2 6z"/>
+        <circle cx="4" cy="11" r="2"/><circle cx="14" cy="7" r="2"/>
+        <circle cx="26" cy="7" r="2"/><circle cx="36" cy="11" r="2"/>
+        <path class="detail" d="M11 29h18"/>
+      </g>
+    </defs>
+  </svg>
+  <div class="board" role="img" aria-label="After Black plays Q{{ puzzle.queen.from }} to {{ puzzle.queen.to }}, White has knights on f3 and d5. Black's king is on a8.">
+    {%- for row in puzzle.rows -%}
+      {%- assign rank = 9 | minus: forloop.index -%}
+      {%- assign pieces = row | split: '' -%}
+      {%- for piece in pieces -%}
+        {%- assign file = 'abcdefgh' | slice: forloop.index0 -%}
+        {%- assign square = file | append: rank -%}
+        {%- assign result = puzzle.results[square] -%}
+        <button type="button" value="{{ square }}" disabled
+          {%- if puzzle.moves[square] %} aria-pressed="true"{% endif -%}
+          {%- if result %}
+            data-result="{{ result.notation | escape }} &middot; {{ result.score | escape | replace: '1/2', '&frac12;' | replace: '-', '&ndash;' }}"
+            data-explanation="{{ result.explanation | smartify | escape }}"
+          {%- endif -%}
+          {%- for knight in puzzle.moves -%}
+            {%- if knight[1] contains square %} data-from="{{ knight[0] }}" class="legal"{% endif -%}
+          {%- endfor -%}>
+          {%- if forloop.first %}<small class="rank">{{ rank }}</small>{% endif -%}
+          {%- if rank == 1 %}<small class="file">{{ file }}</small>{% endif -%}
+          {%- unless piece == '.' -%}
+            {%- assign lower = piece | downcase -%}
+            {%- assign name = puzzle.names[lower] -%}
+            {%- if lower == piece -%}{% assign side = 'black' %}{%- else -%}{% assign side = 'white' %}{%- endif -%}
+            <svg class="{{ side }}" data-piece="{{ side }} {{ name }}" viewBox="-2 -2 44 44" aria-hidden="true"><use href="#{{ name }}"/></svg>
+          {%- endunless -%}
+        </button>
+      {%- endfor -%}
+    {%- endfor -%}
+  </div>
+  <p role="status"></p>
+  <noscript>
+    <details>
+      <summary>After ...Q{{ puzzle.queen.to }}, which knight wins?</summary>
+      {% for answer in puzzle.results %}
+        <p><strong>{{ answer[1].notation | escape }}</strong> {{ answer[1].explanation | smartify | escape }}</p>
+      {% endfor %}
+    </details>
+  </noscript>
+</aside>
+<script defer src="{{ '/assets/study.js' | relative_url }}"></script>

@@ -1,17 +1,11 @@
 ---
 layout: default
-title: Not found
+title: Page not found
 description: The requested page does not exist.
 permalink: /404.html
 ---
-<div class="wrap narrow page-space">
-  <header class="page-header">
-    <p class="eyebrow">404</p>
-    <h1>Nothing is here.</h1>
-    <p class="lede">The address may have changed, or the page may not exist.</p>
-    <div class="actions">
-      <a class="button" href="{{ '/' | relative_url }}">Return home</a>
-      <a class="button secondary" href="{{ '/writing/' | relative_url }}">Browse writing</a>
-    </div>
-  </header>
-</div>
+<section class="column">
+  <p class="rubric">404</p>
+  <h1>Page not found</h1>
+  <p>Try the <a href="{{ '/writing/' | relative_url }}">archive</a> or return to the <a href="{{ '/' | relative_url }}">field notes</a>.</p>
+</section>

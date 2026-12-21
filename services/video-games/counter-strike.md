@@ -1,50 +1,27 @@
 ---
 layout: offering
 title: Counter-Strike Coaching
-description: Counter-Strike coaching that builds transferable FPS mechanics, game sense, and team decision-making.
-section: video-games
-kicker: Video game coaching · Former Global Elite
-category_label: Video game coaching
-category_url: /services/video-games/
+headline: Get more rounds out of your aim.
+description: I use CS:GO as the baseline for FPS coaching. We'll sharpen your first shot, then work on the positioning and timing that let you pick better fights.
+kicker: Former Global Elite in CS:GO · Individuals and small teams
+action: Request a demo review
+focus:
+  - Aim and movement
+  - Positioning and trades
+  - Team decisions
+example: I win my opening duels on Mirage but keep losing the round after that.
+order: 3
 contact: csgo@jycsec.com
-permalink: /services/video-games/counter-strike/
 ---
 
-## Aim creates options. Decisions convert them.
+## Already the best shot in your stack?
 
-Counter-Strike is the baseline because it exposes FPS fundamentals cleanly: movement affects accuracy, information is incomplete, utility changes space, deaths are costly, and every decision interacts with time and economy.
+Send me a round where you got two kills and still lost the site. That's the footage we need to get past “all aim, no brain.”
 
-This is for individual players or small groups who want to improve at Counter-Strike and develop skills that transfer to other tactical shooters. If your mechanics are ahead of your decisions, the goal is to move beyond being “all aim, no brain.”
+## Two passes through your demo
 
-## Mechanics
+**First, mechanics.** We'll separate crosshair placement, counter-strafe timing, and recoil recovery. I'll build a warm-up around the error that actually shows up in your duels.
 
-- Crosshair placement, counter-strafing, movement, and peeking
-- Building an aim routine that trains a weakness instead of chasing a score
-- Angle isolation, recoil control, first-bullet discipline, and repeatability
-- Choosing fights that let good mechanics matter
+**Then, the round.** We’ll watch the same fight from your teammate’s point of view. Could they trade you? Did the flash arrive in time? Did the clock make that last peek unnecessary?
 
-## Game sense
-
-- Positioning, timing, rotations, and reading missing information
-- Understanding what a sound, utility cue, or death changes about the round
-- Knowing when to hold, fight, save, trade, or give up space
-- Reducing autopilot by naming the evidence behind a decision
-
-## Strategy and team play
-
-- Utility with a round purpose rather than a memorized lineup collection
-- Map control, spacing, trading, communication, and role clarity
-- Economy-aware planning and win-condition selection
-- Mid-round adaptation when the opening plan breaks
-
-## Competitive development
-
-Demo review connects the layers. We identify whether a lost round came from mechanics, positioning, information, communication, strategy, or the practice process itself. That diagnosis becomes a smaller set of drills and decision cues.
-
-## Session format
-
-Send your rank, platform, usual roles, maps, current practice routine, and a recent demo or recording. Coaching can be individual or structured around a small team’s shared patterns.
-
-## What you leave with
-
-An annotated demo review, a mechanics routine tied to observed weaknesses, and a short decision framework for your roles and maps. Counter-Strike is the laboratory; the objective is an FPS skill set that is both mechanically sharp and strategically useful.
+You'll get timestamped rounds to revisit, a focused mechanics routine, and a positioning adjustment to try on your main map. If you're coming from another tactical FPS, tell me the game so we can separate transferable habits from Counter-Strike specifics.

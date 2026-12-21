@@ -1,52 +1,26 @@
 ---
 layout: offering
 title: AI Security Architecture
-description: Secure adoption and architecture for organizational agents, from business objective to governed production use.
-section: security
-kicker: Security consultation · AI agents
-category_label: Security
-category_url: /services/security/
-contact: security@jycsec.com
-permalink: /services/security/ai-security/
+headline: Put AI agents to work within limits you set.
+description: Bring one workflow your business wants to automate. I’ll design a pilot with your product, IT, and security teams so they can agree on agent access and decide whether to roll it out.
+kicker: Enterprise AI adoption · Agent permissions
+action: Plan an agent pilot
+focus:
+  - Design an internal pilot
+  - Review an agent architecture
+  - Set rollout requirements
+example: Our support team wants an agent to review refunds. We need clear approval limits.
+order: 3
 ---
 
-## Secure enablement, not security theater
+## Which agents earn their keep?
 
-The objective is not to stop agent use. It is to let the organization pursue a real business outcome without giving a probabilistic system unclear authority, unbounded data access, or tools it cannot safely operate.
+A refund assistant may save most of its time looking up orders and drafting replies. Before you give it authority to move money, I'll help you measure what that extra permission buys.
 
-This is a good fit when teams are moving from experimentation to an internal pilot or production workflow, especially when agents will touch sensitive data, external services, source code, customer interactions, or consequential decisions.
+## Your pilot, ready for a decision
 
-## Start with the business objective
+- **Business case.** Compare resolution time, rework, and error costs against the existing process. Agree on what would justify broader use.
+- **Reference architecture.** Map delegated identity, retrieval permissions, memory retention, and MCP tool access. Specify which actions require an approval tied to the exact transaction.
+- **Release criteria.** Define evaluation cases, monitoring, rollback triggers, and who can revoke the agent’s access.
 
-Before selecting controls, define the job the agent is supposed to do, the value it must create, and the failure the business cannot accept. That creates a basis for deciding:
-
-- Which workflows should remain assistive and which may become agentic
-- What data, tools, and decisions the agent actually needs
-- Where a person must review, approve, or take ownership
-- What evidence demonstrates that the use case is effective and safe enough to expand
-
-## Secure agent architecture
-
-### Identity and authority
-
-Give each agent and workflow an attributable identity, scoped credentials, least-privilege tool access, explicit delegation rules, and a fast way to revoke authority.
-
-### Context, data, and memory
-
-Define what can enter prompts, retrieval, working memory, and long-term memory. Address tenant boundaries, sensitive-data handling, retention, poisoning, provenance, and data exfiltration.
-
-### Tools and action paths
-
-Treat tool calls, MCP servers, APIs, code execution, and browser or system access as security boundaries. High-impact or irreversible actions need deterministic policy enforcement and appropriate approval gates outside the model.
-
-### Evaluation and operations
-
-Build abuse cases, task evaluations, monitoring, audit trails, incident playbooks, and rollback paths before scale makes unsafe behavior difficult to reconstruct.
-
-## From pilot to operating model
-
-The work can connect leadership objectives to engineering controls: use-case intake, risk tiers, acceptable-use policy, platform and vendor decisions, reference patterns, ownership, exception handling, and criteria for moving from experiment to production.
-
-## What you leave with
-
-Depending on scope: a secure-adoption roadmap, agent reference architecture, threat and abuse-case model, control matrix, pilot requirements, evaluation plan, or operating model. I am not selling an agent platform; the deliverable is a clearer set of decisions and controls for the environment you intend to run.
+You get a written recommendation on what to launch, what to keep under human review, and what to defer. Your team can reuse the same approval process for the next agent.

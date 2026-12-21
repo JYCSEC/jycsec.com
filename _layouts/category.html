@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<section data-section="{{ page.section }}">
+  <a class="back" href="{{ '/services/' | relative_url }}">&larr; All services</a>
+  <header class="service-intro">
+    <div>
+      <h1>{{ page.title | escape }}</h1>
+      <p>{{ page.description | escape }}</p>
+    </div>
+    <a class="compare" href="{{ '/outreach/' | relative_url }}#request">Help me choose &rarr;</a>
+  </header>
+  {% include offerings.html category=page detailed=true %}
+</section>

@@ -1,41 +1,42 @@
 <!doctype html>
-<html lang="en" data-section="{{ page.section | default: 'home' }}">
+<html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
-  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
-  <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | absolute_url }}">
+  <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+  <link rel="canonical" href="{{ page.url | absolute_url | escape }}">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }}" href="{{ '/feed.xml' | absolute_url | escape }}">
+  {%- capture mark -%}
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill="#cc4a2b" fill-rule="evenodd" d="M6 0h4v1h3v1h2v7h-1v2h-1v1h-1v1h-1v1H9v1H7v-1H5v-1H4v-1H3v-1H2V9H1V2h2V1h3zM7 4h2v1h1v2H9v4H7V7H6V5h1z"/></svg>
+  {%- endcapture -%}
+  {% assign icon = mark | url_encode | replace: '+', '%20' | prepend: 'data:image/svg+xml,' %}
+  <link rel="icon" href="{{ icon }}">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  {% assign section = page.path | split: '/' | first %}
+  {% if section == 'services' or section == 'outreach' %}
+    <link rel="stylesheet" href="{{ '/assets/services.css' | relative_url }}">
+  {% endif %}
+  {% if page.url == '/' %}<style>{% include study.css %}</style>{% endif %}
   <script src="{{ '/assets/theme.js' | relative_url }}"></script>
 </head>
 <body>
-  <a class="skip-link" href="#content">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="{{ '/' | relative_url }}" aria-label="jycsec home">jycsec<span aria-hidden="true">.</span></a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="{{ '/writing/' | relative_url }}">Writing</a>
-        <a href="{{ '/outreach/' | relative_url }}">Outreach</a>
-        <button class="theme-toggle" type="button" data-theme-toggle>theme: system</button>
-      </nav>
-    </div>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="mast">
+    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ icon }}" width="28" height="28" alt="">{{ site.title | escape }}</a>
+    <nav aria-label="Primary">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Writing</a>
+      <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' %} aria-current="page"{% endif %}>Archive</a>
+      <a href="{{ '/outreach/' | relative_url }}"{% if page.url == '/outreach/' %} aria-current="page"{% endif %}>Contact</a>
+      <button type="button" data-theme-toggle hidden>System</button>
+    </nav>
   </header>
-
-  <main id="content">
-    {{ content }}
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p>© {{ site.time | date: "%Y" }} jycsec. No trackers or web fonts.</p>
-      <nav aria-label="Footer">
-        <a href="{{ '/feed.xml' | relative_url }}">Feed</a>
-        <a href="https://github.com/JYCSEC" rel="me">GitHub</a>
-      </nav>
-    </div>
+  <main id="content">{{ content }}</main>
+  <footer class="colophon">
+    <a href="{{ '/services/' | relative_url }}">Consulting and Coaching Services &rarr;</a>
+    <span>© {{ site.time | date: "%Y" }} {{ site.title | escape }}</span>
   </footer>
 </body>
 </html>
