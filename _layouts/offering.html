@@ -13,7 +13,7 @@ layout: default
       <p class="eyebrow">{{ page.kicker }}</p>
       <h1>{{ page.title }}</h1>
       <p class="lede">{{ page.description }}</p>
-      <a class="button" href="mailto:{{ page.contact }}?subject={{ page.title | url_encode }}">Start a conversation</a>
+      <a class="button" href="mailto:{{ page.contact }}?subject={{ page.title | uri_escape }}">Start a conversation</a>
     </header>
 
     <div class="prose">
@@ -23,7 +23,7 @@ layout: default
     <footer class="contact-panel">
       <p class="eyebrow">Outreach</p>
       <h2>Discuss scope and fit.</h2>
-      <p>Email <a href="mailto:{{ page.contact }}?subject={{ page.title | url_encode }}">{{ page.contact }}</a>. Include the outcome you want, relevant context, and any timing constraints.</p>
+      <p>Email <a href="mailto:{{ page.contact }}?subject={{ page.title | uri_escape }}">{{ page.contact }}</a>. Include the outcome you want, relevant context, and any timing constraints.</p>
     </footer>
   </article>
 </div>
