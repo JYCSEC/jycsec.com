@@ -1,0 +1,29 @@
+{% assign subject = include.subject | url_encode | replace: '+', '%20' %}
+<aside class="intake" id="request" tabindex="-1" aria-labelledby="request-title">
+  <h2 id="request-title">{{ page.action | escape }}</h2>
+  <p>{{ include.reply | escape }}</p>
+  <form id="inquiry" autocomplete="off" data-brand="{{ site.title | escape }}"{% if page.layout == 'offering' %} data-service="{{ include.subject | escape }}"{% endif %} hidden>
+    <label for="focus">Where should we start?</label>
+    <select id="focus" required>
+      <option value="">Choose a focus</option>
+      {% for option in page.focus %}<option>{{ option | escape }}</option>{% endfor %}
+      <option>I'd like your recommendation</option>
+    </select>
+    <label for="context">A little context <span>(optional)</span></label>
+    <textarea id="context" rows="3" maxlength="300" placeholder="{{ page.example | escape }}"></textarea>
+    <button class="action" type="submit">Prepare my request <span aria-hidden="true">&rarr;</span></button>
+    <p class="fine">Review it here, then send it from your own inbox.</p>
+  </form>
+  <div id="review" hidden>
+    <label for="draft">Your email draft</label>
+    <textarea id="draft" rows="7" readonly></textarea>
+    <a class="action" id="compose">Open email app <span aria-hidden="true">&#8599;</span></a>
+    <div class="draft-tools">
+      <button type="button" id="edit">Edit request</button>
+      <button type="button" id="copy">Copy message</button>
+    </div>
+    <p class="fine" role="status">Nothing sent yet. Send the draft in your email app or paste it into webmail.</p>
+  </div>
+  <p class="direct">Direct email: <a id="recipient" href="mailto:{{ include.address | escape }}?subject={{ subject }}">{{ include.address | escape }}</a></p>
+</aside>
+<script defer src="{{ '/assets/request.js' | relative_url }}"></script>

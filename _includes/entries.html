@@ -1,0 +1,10 @@
+{% assign count = include.limit | default: site.posts.size %}
+<ol class="entries">
+  {% for post in site.posts limit: count %}
+    <li>
+      {% include dateline.html entry=post %}
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+      <p>{% include summary.html entry=post %}</p>
+    </li>
+  {% endfor %}
+</ol>

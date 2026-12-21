@@ -1,0 +1,69 @@
+main:has(.intro) { margin-block: auto }
+.notebook {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(35%, 21rem);
+  gap: 7%;
+}
+.notebook:has(.intro) { align-items: center }
+.notebook h1 { font-size: clamp(3.6rem, 7.7vw, 5.5rem); letter-spacing: -.055em }
+
+#study { font: .83rem/1.5 var(--mono) }
+
+#study button {
+  font: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--accent);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.turn { display: flex; justify-content: space-between; align-items: center; gap: .6rem; min-height: 2rem; margin-bottom: .45rem }
+.turn button { min-height: 2rem; flex-shrink: 0 }
+#study [role="status"]:not(:empty) { margin: .75rem 0 0; color: var(--muted); min-height: 4.5em }
+.board {
+  display: grid;
+  grid-template: repeat(8, 1fr) / repeat(8, 1fr);
+  aspect-ratio: 1;
+  background: repeating-conic-gradient(light-dark(#b9916e, #a48564) 0 25%, light-dark(#f0dcba, #d8c29f) 25% 50%) 0 0 / 25% 25%;
+  box-shadow: 0 0 0 1px var(--rule);
+}
+
+#study .board button { position: relative; min-width: 0; text-decoration: none; touch-action: manipulation }
+#study .board button:disabled { cursor: default; opacity: 1 }
+.board small { position: absolute; font: bold .57rem/1 var(--mono); color: #21170e }
+.rank { top: 2px; left: 2px }
+.file { bottom: 1px; right: 2px }
+.board svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: #fffaf0;
+  stroke: #201d19;
+  stroke-width: 1.65;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.board .black { fill: #201d19; --cut: #fffaf0 }
+.detail { fill: none; stroke: var(--cut, #201d19) }
+#study .board .last { background: #f9c93b88 }
+#study .board [aria-pressed="true"] { background: #ffd769; box-shadow: inset 0 0 0 3px #8d2917 }
+.board .legal::after {
+  content: "";
+  position: absolute;
+  inset: 36%;
+  border-radius: 50%;
+  background: #114f42;
+}
+
+.board .legal:has(svg)::after { background: none; inset: 0; border: 3px solid #114f42 }
+.board button:is(:focus-visible, :enabled:hover) { outline: 2px solid #201d19; outline-offset: -2px; z-index: 1 }
+
+@media (max-width: 47rem) {
+  .notebook { grid-template-columns: minmax(0, 1fr); gap: 2rem }
+  #study { width: min(100%, 22rem); margin-inline: auto }
+}

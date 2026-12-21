@@ -1,0 +1,20 @@
+{% assign offerings = site.pages | where: "layout", "offering" | sort: "order" %}
+<ul class="{% if include.detailed %}comparisons{% else %}service-menu{% endif %}">
+  {% for item in offerings %}
+    {% assign category_path = item.path | replace: item.name, 'index.html' %}
+    {% unless category_path == include.category.path %}{% continue %}{% endunless %}
+    {% assign url = item.url | relative_url %}
+    <li>
+      {% if include.detailed %}
+        <div>
+          <p class="rubric">{{ item.kicker | escape }}</p>
+          <h2><a href="{{ url }}">{{ item.title | escape }} &rarr;</a></h2>
+          <p>{{ item.description | escape }}</p>
+        </div>
+        <a class="action" href="{{ url }}#request">{{ item.action | escape }}</a>
+      {% else %}
+        <a href="{{ url }}">{{ item.title | escape }} <span aria-hidden="true">&rarr;</span></a>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>

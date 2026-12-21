@@ -1,42 +1,31 @@
 ---
 layout: offering
 title: Cybersecurity Architecture Consultation
-description: Operational security architecture for vulnerability management, open-source risk, and agentic systems.
-section: security
-kicker: Security consultation · Architecture
-category_label: Security
-category_url: /services/security/
-contact: security@jycsec.com
-permalink: /services/security/cybersecurity-architecture/
+headline: Limit what a compromised service can reach.
+description: I review new system designs and existing infrastructure with your engineers. You get a blueprint for isolating critical workloads and a phased plan for making those changes in production.
+kicker: Infrastructure design · Identity · Network segmentation
+action: Request an architecture review
+focus:
+  - Review a new system design
+  - Replace shared identities
+  - Isolate critical workloads
+  - Address recurring findings
+example: Our services share one database role. We want to separate their permissions without interrupting production.
+order: 1
 ---
 
-## When this is useful
+## Start with one critical workflow
 
-This engagement is for teams whose security program has outgrown its original assumptions. You may have a vulnerability backlog without a defensible way to prioritize it, critical products built on open-source dependencies, or agents beginning to act on company data and systems.
+A reporting job needs daily order totals. Why can it also change a customer’s order?
 
-The goal is not a shelf-bound diagram or a generic control checklist. It is an architecture and operating model that help people make better security decisions after the engagement ends.
+If reporting and checkout share a database role, tightening that role could break checkout. I’ll work with your team to give reporting its own identity, move it to a read-only view of the totals, and verify the reports before retiring the shared access.
 
-## Three areas of focus
+## What your engineers take away
 
-### Vulnerability management that drives decisions
+- **Current and proposed system diagrams** showing where sensitive data crosses trust boundaries, which network paths to keep, and where to isolate workloads.
+- **An access matrix** defining what each service, deployment pipeline, and AI agent can read, change, or deploy, and where to enforce those limits.
+- **A migration plan** that breaks the design into infrastructure-as-code changes, with an owner, acceptance checks, and a rollback point for each stage.
 
-Replace an undifferentiated CVE queue with a system that accounts for reachability, exploitability, business impact, compensating controls, and ownership. We can examine asset visibility, intake and triage, remediation expectations, exceptions, verification, and the feedback loop into engineering.
+## Where vulnerability management fits
 
-### Open-source security as architecture
-
-Open source is not merely a scanner finding. It affects how software enters the organization, how provenance is established, who can approve exceptions, and what happens when a dependency becomes unmaintained or compromised. Work may cover dependency policy, SBOM use, build provenance, update strategy, and patch, fork, replace, or isolate decisions.
-
-### Agentic security
-
-Agents introduce identities, permissions, memory, tool access, and delegated authority that conventional application models often hide. We can design trust boundaries for model context, retrieval, MCP or other tool protocols, human approvals, audit trails, revocation, and recovery when an agent behaves outside its intended role.
-
-## How I work
-
-1. Define the business objective, constraints, and decisions the architecture must support.
-2. Trace assets, identities, data flows, dependencies, and trust boundaries.
-3. Model plausible attack paths and operational failure modes.
-4. Design controls with owners, verification criteria, and an implementation sequence.
-
-## What you leave with
-
-Scope may produce a current-state map, threat model, decision-ready architecture memo, vulnerability-management operating model, open-source guardrails, or agent security reference architecture. Recommendations separate immediate risk reduction from structural work and include a practical way to verify that the intended control exists.
+Recurring findings help us choose which design changes to prioritize. If ten teams keep patching the same open-source library by hand, we’ll look at moving it into a maintained base image and automating downstream rebuilds.

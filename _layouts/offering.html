@@ -1,29 +1,23 @@
 ---
 layout: default
 ---
-<div class="wrap narrow page-space">
-  <nav class="crumbs" aria-label="Breadcrumb">
-    <a href="{{ '/services/' | relative_url }}">Services</a>
-    <span aria-hidden="true">/</span>
-    <a href="{{ page.category_url | relative_url }}">{{ page.category_label }}</a>
-  </nav>
-
-  <article class="offering">
-    <header class="offering-header">
-      <p class="eyebrow">{{ page.kicker }}</p>
-      <h1>{{ page.title }}</h1>
-      <p class="lede">{{ page.description }}</p>
-      <a class="button" href="mailto:{{ page.contact }}?subject={{ page.title | uri_escape }}">Start a conversation</a>
+{% assign category_path = page.path | replace: page.name, 'index.html' %}
+{% assign category = site.pages | where: 'path', category_path | first %}
+{% assign address = page.contact | default: category.contact %}
+<nav class="meta" aria-label="Breadcrumb">
+  <a href="{{ '/services/' | relative_url }}">Services</a> /
+  <a href="{{ category.url | relative_url }}">{{ category.title | escape }}</a>
+</nav>
+<article class="engagement" data-section="{{ category.section }}">
+  <div>
+    <header class="pitch">
+      <p class="rubric">{{ page.title | escape }}</p>
+      <h1>{{ page.headline | escape }}</h1>
+      <p class="lede">{{ page.description | escape }}</p>
+      <p class="credential">{{ page.kicker | escape }}</p>
+      <a class="action jump" href="#request">{{ page.action | escape }} <span aria-hidden="true">&darr;</span></a>
     </header>
-
-    <div class="prose">
-      {{ content }}
-    </div>
-
-    <footer class="contact-panel">
-      <p class="eyebrow">Outreach</p>
-      <h2>Discuss scope and fit.</h2>
-      <p>Email <a href="mailto:{{ page.contact }}?subject={{ page.title | uri_escape }}">{{ page.contact }}</a>. Include the outcome you want, relevant context, and any timing constraints.</p>
-    </footer>
-  </article>
-</div>
+    <div class="prose">{{ content }}</div>
+  </div>
+  {% include request.html address=address reply=category.reply subject=page.title %}
+</article>

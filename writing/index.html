@@ -1,30 +1,15 @@
 ---
 layout: default
-title: Writing
-description: Notes and research from jycsec across security, AI, finance, medicine, games, and psychology.
-section: writing
-permalink: /writing/
+title: Archive
+description: All writing by jycsec, newest first.
 ---
-<div class="wrap page-space">
-  <header class="page-header">
-    <p class="eyebrow">Writing</p>
-    <h1>Notes across changing fields.</h1>
-    <p class="lede">Security, AI, finance, medical research, games, psychology, and whatever becomes useful next.</p>
-  </header>
-
+<section class="column">
+  <p class="rubric">Writing</p>
+  <h1>{{ page.title | escape }}</h1>
   {% if site.posts.size > 0 %}
-    <div class="post-list">
-      {% for post in site.posts %}
-        <article class="post-row">
-          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
-          <div>
-            <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-            {% if post.description %}<p>{{ post.description }}</p>{% endif %}
-          </div>
-        </article>
-      {% endfor %}
-    </div>
+    {% include entries.html %}
   {% else %}
-    <p class="empty">The archive is empty. The first note will appear here.</p>
+    <p>The first essay will appear here and in the feed. For now, there’s a <a href="{{ '/' | relative_url }}">short introduction</a>.</p>
   {% endif %}
-</div>
+  <div class="reading-links">{% include feed-link.html %}</div>
+</section>

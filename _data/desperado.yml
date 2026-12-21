@@ -1,0 +1,34 @@
+# Position after the queen move, rank 8 down to rank 1. Uppercase is White.
+queen:
+  from: a4
+  to: h4
+  duration_ms: 600
+rows:
+  - krb.....
+  - .p.p.p.p
+  - nP.P.P.P
+  - R..N....
+  - .......q
+  - ..B.PN..
+  - P.P.B.P.
+  - ...Q.RK.
+names:
+  k: king
+  q: queen
+  r: rook
+  b: bishop
+  n: knight
+  p: pawn
+moves:
+  f3: [d2, d4, e1, e5, g5, h2, h4]
+  d5: [b4, c7, e7, f4]
+# Every other marked destination leaves Black a reply.
+results:
+  h4:
+    notation: Nxh4
+    score: "1/2-1/2"
+    explanation: Stalemate. The desperado queen was Black's only mobile piece. The king is not in check, but Black has no legal move.
+  c7:
+    notation: "Nc7#"
+    score: "1-0"
+    explanation: Checkmate. The rook on a5 pins the a6 knight to the king, so it cannot take on c7. The queen stays on h4.

@@ -1,0 +1,4 @@
+<p class="meta">
+  <time datetime="{{ include.entry.date | date_to_xmlschema }}">{{ include.entry.date | date: "%d %b %Y" }}</time>
+  {% if include.entry.topics.size > 0 %}<span>{{ include.entry.topics | join: " / " | escape }}</span>{% endif %}
+</p>

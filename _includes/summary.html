@@ -1,0 +1,2 @@
+{%- assign lead = include.entry.excerpt | split: '</p>' | first | strip_html -%}
+{{- include.entry.description | default: lead | normalize_whitespace | truncate: 150 | escape_once -}}

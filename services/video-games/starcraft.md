@@ -1,50 +1,27 @@
 ---
 layout: offering
 title: StarCraft II Coaching
-description: Protoss-first StarCraft II coaching for game reading, theory, and repeatable game-state decisions.
-section: video-games
-kicker: Video game coaching · WoL Grandmaster NA
-category_label: Video game coaching
-category_url: /services/video-games/
+headline: Your build order ends. Now what?
+description: I coach Protoss players through the part of the game the build guide skips. We'll turn your scouting information into a plan for when to expand, defend, or move out.
+kicker: WoL Grandmaster NA · Masters level in HotS and LotV
+action: Request an SC2 review
+focus:
+  - Protoss build transitions
+  - Scouting and game reads
+  - Army timing and positioning
+example: PvZ, Diamond. I struggle to tell when I can safely take my third.
+order: 1
 contact: starcraft@jycsec.com
-permalink: /services/video-games/starcraft/
 ---
 
-## Who this is for
+## Send me two losses that look the same
 
-Protoss players who want to understand the game they are in, not only execute a build they memorized. Players of any race can also use the coaching for general game reading, theory, and replay analysis, but the deepest race-specific work is Protoss.
+You die to the same push twice. In one replay you never saw it coming. In the other you saw it a minute out and still had half your army warping in when it hit. Those are two different practice plans.
 
-The Wings of Liberty Grandmaster credential establishes the competitive foundation. The coaching itself focuses on durable reasoning: information, economy, production, timing, position, and the transitions that connect them.
+## What we'll build from your replays
 
-## Read the state before choosing the move
+- **A matchup read.** We pause under your fog of war. You call the opponent's likely follow-up and tell me what scout would change your mind.
+- **A branch off your opener.** I'll map the Probe, gas, Chrono Boost, and Warp Gate decisions that get the right units to the fight on time.
+- **A ladder drill.** You get a checkpoint to review in the next few games, even when you win.
 
-At important replay moments, we slow down and ask:
-
-- What do we know, and what are we only assuming?
-- What can the opponent reasonably have at this time?
-- Are we ahead, even, behind, or simply strong in different dimensions?
-- What must happen next for the current plan to work?
-- Which loss condition deserves attention now?
-
-These questions turn scouting into decisions and help replace panic reactions with recognizable game-state patterns.
-
-## Protoss-specific work
-
-- Probe production, Chrono Boost, production cycles, and spending
-- Scouting routes and responses to incomplete information
-- Gateway counts, tech transitions, warp-in positioning, and reinforcement
-- Timing attacks: what creates the window and when the window has closed
-- Engagement geometry, defensive setup, and protecting fragile tech paths
-- Matchup plans that include branches rather than one brittle build order
-
-## Theory that survives the patch
-
-Build orders matter, but the lesson is why they work: what is being optimized, which information changes the plan, and how the resulting army or economy should be used. We classify errors as execution, information, interpretation, strategy, or attention so practice targets the real problem.
-
-## Session format
-
-Send three to five replays, your race, league or MMR, and the matchups or situations that feel least stable. A session pauses at decision points, reconstructs the game state, and turns the diagnosis into concrete rules and drills for the next ladder block.
-
-## What you leave with
-
-A replay-based diagnosis, a short set of decision rules, and a practice plan. Where useful, that includes build benchmarks; it always includes the reasoning needed to recognize when the benchmark no longer applies.
+Protoss is my specialty. If you play Terran or Zerg and want to work on game theory or reading the map, tell me your matchup.

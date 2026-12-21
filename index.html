@@ -1,57 +1,26 @@
 ---
 layout: default
-description: Independent writing and advisory work across security, systems, finance, research, and strategic games.
-section: home
+title: Field notes
+description: I write about cybersecurity, open source, and AI, with detours into strategy games, finance, medical research, and psychology.
 ---
-<section class="hero wrap">
-  <p class="eyebrow">Independent practice and notes</p>
-  <h1>Security, systems, and strategy.</h1>
-  <p class="lede">Writing and practical work across cybersecurity, AI, finance, medical research, strategic games, and psychology.</p>
-  <div class="actions">
-    <a class="button" href="{{ '/services/' | relative_url }}">Consulting and Coaching Services</a>
-    <a class="button secondary" href="{{ '/writing/' | relative_url }}">Read the writing</a>
-  </div>
-</section>
+<div class="notebook">
+  <section>
+    <p class="rubric">{{ site.description | escape }}</p>
+    <h1>Field <i>notes</i><span class="period">.</span></h1>
 
-<section class="section">
-  <div class="wrap">
-    <div class="section-heading">
-      <h2>Current topics</h2>
-      <p>Subject areas can change. The through-line is careful reasoning about complex systems, incentives, risk, and decision-making.</p>
-    </div>
-    <ul class="topic-list" aria-label="Current writing topics">
-      <li>Security</li>
-      <li>Artificial intelligence</li>
-      <li>Finance</li>
-      <li>Medical research</li>
-      <li>Strategic games</li>
-      <li>Video games</li>
-      <li>Psychiatry</li>
-      <li>Psychology</li>
-    </ul>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="section-heading">
-      <h2>Latest writing</h2>
-      <p>Short notes, deeper research, and working models. Posts are static, readable, and free of tracking scripts.</p>
-    </div>
     {% if site.posts.size > 0 %}
-      <div class="post-list">
-        {% for post in site.posts limit: 6 %}
-          <article class="post-row">
-            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
-            <div>
-              <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-              {% if post.description %}<p>{{ post.description }}</p>{% endif %}
-            </div>
-          </article>
-        {% endfor %}
-      </div>
+      {% include entries.html limit=site.recent_posts %}
     {% else %}
-      <p class="empty">No public notes yet. New entries will appear here.</p>
+      <div class="intro">
+        <p>{{ page.description | escape }}</p>
+        <p>Before I take a piece or grant a permission, I ask the same question: <em>what can the other side do next?</em></p>
+      </div>
     {% endif %}
-  </div>
-</section>
+
+    <div class="reading-links">
+      {% if site.posts.size > 0 %}<a href="{{ '/writing/' | relative_url }}">All writing &rarr;</a>{% endif %}
+      {% include feed-link.html %}
+    </div>
+  </section>
+  {% include chess-study.html %}
+</div>

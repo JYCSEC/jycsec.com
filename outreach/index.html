@@ -1,37 +1,37 @@
 ---
 layout: default
-title: Outreach
-description: Contact jycsec about consulting, coaching, research, writing, speaking, or collaboration.
-section: outreach
-permalink: /outreach/
+title: Contact
+description: Contact jycsec for a service recommendation, a collaboration, or a question about the writing.
+contact: hello@jycsec.com
+action: Ask where to start
+reply: Describe what you want to accomplish. I'll point you to the right service or let you know if someone else would be a better fit.
+focus:
+  - Security consulting
+  - Game coaching
+  - Financial education
+  - Speaking or collaboration
+  - Writing or corrections
+example: I have a project in mind and could use help figuring out the scope.
 ---
-<div class="wrap narrow page-space">
-  <nav class="crumbs" aria-label="Breadcrumb">
-    <a href="{{ '/' | relative_url }}">Home</a>
-    <span aria-hidden="true">/</span>
-    <span>Outreach</span>
-  </nav>
-
-  <header class="page-header">
-    <p class="eyebrow">General outreach</p>
-    <h1>Start with the outcome.</h1>
-    <p class="lede">For collaboration, writing, speaking, research, or anything that does not fit a defined service, send a concise note to <a href="mailto:hello@jycsec.com">hello@jycsec.com</a>.</p>
-    <div class="actions">
-      <a class="button" href="mailto:hello@jycsec.com?subject=General%20outreach">Email hello@jycsec.com</a>
+<section class="engagement">
+  <div>
+    <header class="pitch">
+      <p class="rubric">General outreach</p>
+      <h1>Send a note</h1>
+      <p class="lede">Questions, corrections, and reading suggestions are welcome at <a href="mailto:{{ page.contact | escape }}">{{ page.contact | escape }}</a>. If you’re writing about a post, include a link.</p>
+      <a class="action jump" href="#request">{{ page.action | escape }} &darr;</a>
+    </header>
+    <div class="prose">
+      <h2>Working together</h2>
+      <p>For a specific project, <a href="{{ '/services/' | relative_url }}">choose a service</a> or write directly:</p>
+      <ul>
+        {% assign categories = site.pages | where: "layout", "category" | sort: "order" %}
+        {% for category in categories %}
+          {% if category.contact %}<li>{{ category.title | escape }}: <a href="mailto:{{ category.contact | escape }}">{{ category.contact | escape }}</a></li>{% endif %}
+        {% endfor %}
+      </ul>
+      <p>Please keep credentials, raw logs, and financial statements out of email.</p>
     </div>
-  </header>
-
-  <div class="prose">
-    <h2>Useful context</h2>
-    <ul>
-      <li>The decision, outcome, or problem you want to address</li>
-      <li>Relevant constraints, stakeholders, and timing</li>
-      <li>Why you think the work may be a fit</li>
-    </ul>
-
-    <h2>Direct service addresses</h2>
-    <p>Security work: <a href="mailto:security@jycsec.com">security@jycsec.com</a><br>
-      Finance work: <a href="mailto:finance@jycsec.com">finance@jycsec.com</a></p>
-    <p>Game-specific addresses are available on each coaching page so the subject is clear from the first message.</p>
   </div>
-</div>
+  {% include request.html address=page.contact reply=page.reply subject="General outreach" %}
+</section>

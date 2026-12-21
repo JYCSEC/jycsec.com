@@ -1,51 +1,28 @@
 ---
 layout: offering
 title: FIRE Retirement Planning Consultation
-description: Spreadsheet-driven FIRE and retirement scenario planning with risk testing and tax-aware questions.
-section: finance
-kicker: Finance consultation · FIRE
-category_label: Finance
-category_url: /services/finance/
-contact: finance@jycsec.com
-permalink: /services/finance/fire/
+headline: What would one more year of work buy you?
+description: Compare the retirement date you want with a later exit or a move to part-time work. I’ll help you put a dollar value on the additional security each option buys.
+kicker: Financial independence · U.S. retirement planning
+action: Request a FIRE review
+focus:
+  - Compare retirement dates
+  - Test a withdrawal plan
+  - Plan the early retirement years
+example: I want to compare retiring at 50 with working part-time until 53.
+order: 1
 ---
 
-## Build a plan you can inspect
+## Decide how much flexibility you actually have
 
-This is for people pursuing financial independence, considering early retirement, or simply wanting a more rigorous view of retirement readiness. Instead of producing a single magic number, we build scenarios whose assumptions you can see, challenge, and update.
+A plan can finish with money in the bank and still require spending cuts you wouldn't accept. We start with the life you want to fund and the expenses you can't cut.
 
-We can work in ProjectionLab, Google Sheets, or Excel. The best tool is the one you will continue to use. You keep the model and the assumptions behind it.
+## What you keep
 
-## Model the path
+- **An editable retirement model** in ProjectionLab, Excel, or Google Sheets. Compare income, spending, and taxes year by year, including the gap before Social Security and Medicare.
+- **A withdrawal policy** tested against historical return sequences and Monte Carlo simulations. We compare fixed real spending, guardrails, and CAPE-adjusted withdrawal rates by the depth and duration of spending cuts.
+- **A set of scenarios for your tax professional.** See how the timing of Roth conversions and capital gains could affect Marketplace premium credits today and required minimum distributions later.
 
-- Current spending, future spending ranges, income, savings, and account types
-- Accumulation timelines and milestones for reducing work or retiring
-- Withdrawal assumptions, Social Security timing, and required distributions
-- Inflation, fees, longevity, healthcare, and major one-time expenses
-- Base, favorable, and adverse scenarios rather than one forecast
+If you already have a spreadsheet, bring it. I'll show you which assumptions change your retirement date and which ones you can stop fine-tuning.
 
-## Use market indicators without pretending to predict
-
-Market valuation, interest rates, inflation, and economic conditions can inform assumptions and risk ranges. They should not become a confident market-timing signal. We use indicators to ask how exposed the plan is, what could break it, and which actions improve resilience.
-
-Risk work may include sequence-of-returns stress, spending flexibility, cash or bond buffers, employment interruption, large expenses, and the consequences of retiring into an unfavorable market.
-
-## Review tax-aware opportunities
-
-For U.S. households, we can identify planning topics to model and take to a qualified tax professional. Depending on your situation, that may include:
-
-- The order and purpose of tax-deferred, Roth, HSA, and taxable savings
-- Roth conversions and conversion-ladder scenarios
-- Capital-gain or loss realization and charitable-giving strategies
-- Healthcare and ACA subsidy interactions before Medicare
-- Required minimum distributions and later-life tax concentration
-
-Rules, thresholds, and suitability change. The purpose is to make the opportunity and tradeoff visible, not to provide an official tax opinion.
-
-## What you leave with
-
-An editable ProjectionLab project or spreadsheet, an assumptions register, comparable scenarios, a risk-mitigation checklist, and a set of next decisions. Where a question requires a CPA, attorney, or licensed investment professional, it is labeled for follow-up rather than disguised as certainty.
-
-## Important boundary
-
-This is educational scenario planning, not individualized investment management, official tax advice, legal advice, or a fiduciary relationship. I do not take custody of assets, execute trades, or recommend a specific security or financial product. Consult appropriately licensed professionals before acting on regulated or jurisdiction-specific questions.
+*Educational planning only. I don't manage investments, act as a fiduciary, or provide tax or legal advice. Projections are uncertain.*
